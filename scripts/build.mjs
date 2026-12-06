@@ -23,12 +23,13 @@ const args = new Set(process.argv.slice(2));
 const SERVE = args.has('--serve');
 const DEV = args.has('--dev');
 
+// When several rules match, the later one wins, so specific paths come after general ones.
 const HEADERS = `/js/*
-  Cache-Control: public, max-age=31536000, immutable
-/assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
 /assets/*
   Cache-Control: public, max-age=604800
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
