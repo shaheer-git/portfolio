@@ -56,7 +56,7 @@ Motion is switched off for visitors whose system asks for reduced motion. Add `?
 
 Upload the `dist/` folder to any static host. All of these are free for a site like this:
 
-- **Netlify**: drag `dist/` onto app.netlify.com/drop, or connect the repo with build command `npm run build` and publish directory `dist`.
+- **Netlify**: connect the repo and it deploys on every push. `netlify.toml` already sets the build command (`npm run build`), the publish directory (`dist`) and Node 20. You can also drag a built `dist/` onto app.netlify.com/drop.
 - **Cloudflare Pages**: build command `npm run build`, output directory `dist`.
 - **Vercel**: framework "Other", build command `npm run build`, output directory `dist`.
 
