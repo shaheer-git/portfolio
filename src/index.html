@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammed Shaheer — Full Stack Developer</title>
+  <meta name="description" content="Mohammed Shaheer, Full Stack Developer in Bengaluru with nearly four years of building SaaS, CRM and document-management products in React, Next.js, TypeScript, Node.js and Python.">
+  <meta property="og:title" content="Mohammed Shaheer — Full Stack Developer">
+  <meta property="og:description" content="SaaS, CRM and document-management products, built end to end. Live work: Arches CRM, OwnClinic, GOAT Gaming Café, FyreHub, EzyScrap.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#060606">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23f2f2f0'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-weight='900' font-size='24' fill='%23060606'%3EMS%3C/text%3E%3C/svg%3E">
+  <!-- Everything is self-hosted: no third-party origins on the critical path. -->
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/portrait-720.webp" imagesrcset="assets/portrait-480.webp 480w, assets/portrait-720.webp 720w, assets/portrait-960.webp 960w" imagesizes="(max-width: 900px) 92vw, 33vw" fetchpriority="high">
+  <!-- build: this stylesheet is inlined into the page -->
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Hide intro text until GSAP takes over; never longer than 2 s, never with reduced motion. */
+    (function () {
+      var d = document.documentElement;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      d.classList.add('js-motion');
+      setTimeout(function () { d.classList.remove('js-motion'); }, 2000);
+    })();
+  </script>
+  <!-- GSAP + ScrollTrigger are bundled into main.js; Three.js is a separate chunk loaded after the page has painted. -->
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#about">Skip to content</a>
+
+<div class="page-wrapper" data-root data-smoke="0.6">
+
+  <!-- Three.js: slow-motion smoke + scroll particles (fixed, behind everything) -->
+  <canvas class="bg-canvas" data-gl aria-hidden="true"></canvas>
+  <div class="cursor" data-cursor aria-hidden="true"></div>
+
+  <nav class="nav glass" data-nav aria-label="Primary">
+    <a href="#top" class="nav_logo" aria-label="Mohammed Shaheer, back to top">MS</a>
+    <div class="nav_links">
+      <a class="nav_link" href="#about">About</a>
+      <a class="nav_link" href="#work">Work</a>
+      <a class="nav_link" href="#experience">Experience</a>
+      <a class="nav_link" href="#stack">Stack</a>
+    </div>
+    <a href="#contact" class="btn btn-light" data-magnet>Let’s talk
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+    </a>
+  </nav>
+
+  <main class="main-wrapper">
+
+    <!-- HERO -->
+    <section id="top" class="section_hero" data-hero>
+      <div class="hero_meta" data-intro-fade>
+        <span class="text-mono text-muted">Portfolio — 2026</span>
+        <span class="text-mono text-muted">Bengaluru, India · 12.97° N 77.59° E</span>
+      </div>
+
+      <div class="hero_card" data-hero-card>
+        <div class="hero_card-par" data-hero-par>
+          <img class="hero_img" data-hero-img src="assets/portrait-720.webp" srcset="assets/portrait-480.webp 480w, assets/portrait-720.webp 720w, assets/portrait-960.webp 960w" sizes="(max-width: 900px) 92vw, 33vw" width="960" height="1160" fetchpriority="high" alt="Mohammed Shaheer in black sunglasses and a black zip jacket, backlit against white">
+        </div>
+        <span class="hero_chip glass text-mono"><span class="hero_chip-dot"></span>Full Stack Developer</span>
+      </div>
+
+      <h1 class="hero_title">
+        <span class="hero_title-first" data-hero-first><span class="hero_title-line" data-intro-line>Mohammed</span></span>
+        <span class="hero_title-last" data-hero-name><span class="hero_title-line" data-intro-line>Shaheer</span></span>
+      </h1>
+
+      <div class="hero_side is-left" data-hero-side>
+        <div class="hero_panel glass" data-intro-fade>
+          <span class="text-mono text-muted">(Hello)</span>
+          <p class="hero_intro">I build SaaS, CRM and document-management products end to end — React and Next.js up front, Node.js and Python behind, shipped through tests and CI/CD.</p>
+          <div class="btn_row">
+            <a href="#work" class="btn btn-light" data-magnet>View work</a>
+            <a href="#contact" class="btn btn-outline" data-magnet>Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero_side is-right" data-hero-side>
+        <div class="hero_panel glass" data-intro-fade>
+          <span class="text-mono text-muted">(Currently)</span>
+          <div>
+            <p class="hero_role">Software Developer</p>
+            <p class="hero_role-sub">Skad IT Solutions L.L.C · Mar 2025 — now</p>
+          </div>
+          <div class="divider"></div>
+          <div>
+            <p class="text-mono text-muted">Previously</p>
+            <p class="hero_prev">Extrieve Technologies · 2023 — 2025</p>
+          </div>
+          <div class="chip_row">
+            <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Node.js</span><span class="chip">Python</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero_bottom" data-intro-fade>
+        <a href="#about" class="hero_scroll text-mono">Scroll to explore <span class="hero_scroll-line"><span class="hero_scroll-fill" data-cue></span></span></a>
+        <div class="hero_facts">
+          <div><p class="hero_fact">~4 yrs</p><p class="text-mono text-muted">Experience</p></div>
+          <div><p class="hero_fact">5</p><p class="text-mono text-muted">Live products</p></div>
+          <div><p class="hero_fact">2</p><p class="text-mono text-muted">Companies</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="section_marquee" aria-label="Core stack">
+      <div class="marquee_band">
+        <div class="marquee_track" data-marquee>
+          <div class="marquee_group">
+            <span>React.js</span><span class="marquee_dot" aria-hidden="true"></span>
+            <span class="is-outline">Next.js</span><span class="marquee_dot" aria-hidden="true"></span>
+            <span>TypeScript</span><span class="marquee_dot" aria-hidden="true"></span>
+            <span class="is-outline">Node.js</span><span class="marquee_dot" aria-hidden="true"></span>
+            <span>Express</span><span class="marquee_dot" aria-hidden="true"></span>
+            <span class="is-outline">Python</span><span class="marquee_dot" aria-hidden="true"></span>
+            <span>MongoDB</span><span class="marquee_dot" aria-hidden="true"></span>
+            <span class="is-outline">PostgreSQL</span><span class="marquee_dot" aria-hidden="true"></span>
+            <span>AWS S3</span><span class="marquee_dot" aria-hidden="true"></span>
+            <span class="is-outline">Tailwind</span><span class="marquee_dot" aria-hidden="true"></span>
+          </div>
+          <div class="marquee_group" aria-hidden="true">
+            <span>React.js</span><span class="marquee_dot"></span>
+            <span class="is-outline">Next.js</span><span class="marquee_dot"></span>
+            <span>TypeScript</span><span class="marquee_dot"></span>
+            <span class="is-outline">Node.js</span><span class="marquee_dot"></span>
+            <span>Express</span><span class="marquee_dot"></span>
+            <span class="is-outline">Python</span><span class="marquee_dot"></span>
+            <span>MongoDB</span><span class="marquee_dot"></span>
+            <span class="is-outline">PostgreSQL</span><span class="marquee_dot"></span>
+            <span>AWS S3</span><span class="marquee_dot"></span>
+            <span class="is-outline">Tailwind</span><span class="marquee_dot"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section_about container">
+      <div class="split">
+        <div class="split_side"><span class="text-mono text-muted">(01) — About</span></div>
+        <div class="split_main about_main">
+          <p class="about_lead"><span class="text-fill" data-fill>Full stack developer with nearly four years of building SaaS, CRM and document-management products end to end. React, Next.js and TypeScript up front; Node.js, Express and Python behind — every feature owned from UI and API design through testing and CI/CD deployment.</span></p>
+          <div class="stats_grid" data-stagger>
+            <div class="stat_card glass">
+              <span class="text-mono text-muted">Experience</span>
+              <div>
+                <p class="stat_num"><span data-count="4">4</span><span class="stat_unit is-word"> yrs</span></p>
+                <p class="stat_text">Shipping production web apps since January 2023.</p>
+              </div>
+            </div>
+            <div class="stat_card glass">
+              <span class="text-mono text-muted">Live</span>
+              <div>
+                <p class="stat_num"><span data-count="5">5</span></p>
+                <p class="stat_text">Products running in production — linked below.</p>
+              </div>
+            </div>
+            <div class="stat_card glass">
+              <span class="text-mono text-muted">Quality</span>
+              <div>
+                <p class="stat_num"><span data-count="90">90</span><span class="stat_unit">%+</span></p>
+                <p class="stat_text">Test coverage enforced in GitHub Actions CI.</p>
+              </div>
+            </div>
+            <div class="stat_card glass">
+              <span class="text-mono text-muted">Delivery</span>
+              <div>
+                <p class="stat_num"><span data-count="50">50</span><span class="stat_unit">%</span></p>
+                <p class="stat_text">Less deployment time after automating builds.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section_work container">
+      <div class="section_head">
+        <div class="section_head-title">
+          <span class="text-mono text-muted">(02) — Selected work</span>
+          <h2 class="heading-xxl">
+            <span class="mask"><span class="mask_inner" data-rise>Live</span></span>
+            <span class="mask"><span class="mask_inner is-outline" data-rise>Builds</span></span>
+          </h2>
+        </div>
+        <p class="section_intro" data-fade>Five products running in production today — a multi-tenant CRM, clinic software and business sites. Every card opens the live site.</p>
+      </div>
+
+      <article class="project_card is-feature glass" data-card data-tilt>
+        <div class="project_preview" aria-hidden="true">
+          <div class="browser_bar"><span class="browser_dot"></span><span class="browser_dot"></span><span class="browser_dot"></span><span class="browser_url text-mono">app.archescrm.com</span></div>
+          <div class="project_canvas">
+            <div class="kanban">
+              <div class="kanban_col"><div class="kanban_label" style="width:42%"></div><div class="kanban_card"></div><div class="kanban_card"></div><div class="kanban_card"></div></div>
+              <div class="kanban_col"><div class="kanban_label" style="width:56%"></div><div class="kanban_card"></div><div class="kanban_card is-active"></div></div>
+              <div class="kanban_col"><div class="kanban_label" style="width:30%"></div><div class="kanban_card is-won"></div></div>
+            </div>
+            <span class="project_wordmark is-large">Arches CRM</span>
+          </div>
+        </div>
+        <div class="project_body">
+          <div class="project_info">
+            <div class="project_meta"><span class="text-mono inv">01 — Arches CRM</span><span class="text-mono inv">SaaS · CRM</span></div>
+            <h3 class="project_title is-large">Multi-tenant CRM for real-time lead tracking</h3>
+            <p class="project_desc inv">A workspace-based CRM with lead pipelines and analytics, built end to end from the React and Next.js interface to the Node.js REST layer. Optimised hooks and memoisation lifted data-handling efficiency by 45%.</p>
+            <div class="chip_row"><span class="chip inv">React.js</span><span class="chip inv">Next.js</span><span class="chip inv">TypeScript</span><span class="chip inv">Node.js</span><span class="chip inv">Tailwind CSS</span></div>
+          </div>
+          <a class="btn btn-cta" data-magnet href="https://app.archescrm.com/sign-in" target="_blank" rel="noopener">Open the live app <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></a>
+        </div>
+      </article>
+
+      <div class="projects_grid">
+        <article class="project_card glass" data-card data-tilt>
+          <div class="project_preview" aria-hidden="true">
+            <div class="browser_bar"><span class="browser_dot"></span><span class="browser_dot"></span><span class="browser_dot"></span><span class="browser_url text-mono">ownclinic.in</span></div>
+            <div class="project_canvas"><span class="project_index">02</span><span class="project_wordmark">OwnClinic</span></div>
+          </div>
+          <div class="project_body">
+            <div class="project_meta"><span class="text-mono inv">02 — OwnClinic</span><span class="text-mono inv">Healthcare SaaS</span></div>
+            <h3 class="project_title">Clinic management for OPD clinics in India</h3>
+            <p class="project_desc inv">Online booking by link or QR, token and live-queue boards, e-prescriptions in English, Tamil and Hindi, GST billing with UPI and Razorpay links, and WhatsApp reminders.</p>
+            <div class="chip_row"><span class="chip inv">Booking &amp; queues</span><span class="chip inv">Billing</span><span class="chip inv">WhatsApp</span><span class="chip inv">Razorpay</span></div>
+            <a class="btn btn-cta" data-magnet href="https://ownclinic.in/" target="_blank" rel="noopener">Visit ownclinic.in <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></a>
+          </div>
+        </article>
+
+        <article class="project_card glass" data-card data-tilt>
+          <div class="project_preview" aria-hidden="true">
+            <div class="browser_bar"><span class="browser_dot"></span><span class="browser_dot"></span><span class="browser_dot"></span><span class="browser_url text-mono">goatgamingcafe.in</span></div>
+            <div class="project_canvas"><span class="project_index">03</span><span class="project_wordmark">G.O.A.T</span></div>
+          </div>
+          <div class="project_body">
+            <div class="project_meta"><span class="text-mono inv">03 — GOAT Gaming Café</span><span class="text-mono inv">Business site</span></div>
+            <h3 class="project_title">Home of The G.O.A.T Gaming Café</h3>
+            <p class="project_desc inv">A gaming café with high-performance PCs, next-gen consoles, a racing simulator and a streaming room — the site covers services, gallery, franchise enquiries and player reviews.</p>
+            <div class="chip_row"><span class="chip inv">Services</span><span class="chip inv">Gallery</span><span class="chip inv">Franchise</span><span class="chip inv">Reviews</span></div>
+            <a class="btn btn-cta" data-magnet href="https://www.goatgamingcafe.in/" target="_blank" rel="noopener">Visit goatgamingcafe.in <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></a>
+          </div>
+        </article>
+
+        <article class="project_card glass" data-card data-tilt>
+          <div class="project_preview" aria-hidden="true">
+            <div class="browser_bar"><span class="browser_dot"></span><span class="browser_dot"></span><span class="browser_dot"></span><span class="browser_url text-mono">fyrehub.in</span></div>
+            <div class="project_canvas"><span class="project_index">04</span><span class="project_wordmark">FyreHub</span></div>
+          </div>
+          <div class="project_body">
+            <div class="project_meta"><span class="text-mono inv">04 — FyreHub</span><span class="text-mono inv">Agency site</span></div>
+            <h3 class="project_title">Creative and digital-marketing agency</h3>
+            <p class="project_desc inv">Services from branding to motion graphics, a featured social-media portfolio, client testimonials and a get-started funnel for new enquiries.</p>
+            <div class="chip_row"><span class="chip inv">Services</span><span class="chip inv">Portfolio</span><span class="chip inv">Testimonials</span><span class="chip inv">Lead capture</span></div>
+            <a class="btn btn-cta" data-magnet href="https://fyrehub.in/" target="_blank" rel="noopener">Visit fyrehub.in <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></a>
+          </div>
+        </article>
+
+        <article class="project_card glass" data-card data-tilt>
+          <div class="project_preview" aria-hidden="true">
+            <div class="browser_bar"><span class="browser_dot"></span><span class="browser_dot"></span><span class="browser_dot"></span><span class="browser_url text-mono">ezyscrap.netlify.app</span></div>
+            <div class="project_canvas"><span class="project_index">05</span><span class="project_wordmark">EzyScrap</span></div>
+          </div>
+          <div class="project_body">
+            <div class="project_meta"><span class="text-mono inv">05 — EzyScrap</span><span class="text-mono inv">Lead generation</span></div>
+            <h3 class="project_title">Vehicle scrapping, made simple</h3>
+            <p class="project_desc inv">Instant quotes, a quick call-back form, appointment booking and free doorstep pickup — a short, clear path from visitor to booked collection.</p>
+            <div class="chip_row"><span class="chip inv">Quote flow</span><span class="chip inv">Forms</span><span class="chip inv">Booking</span><span class="chip inv">Netlify</span></div>
+            <a class="btn btn-cta" data-magnet href="https://ezyscrap.netlify.app/" target="_blank" rel="noopener">Visit ezyscrap <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="also">
+        <span class="text-mono text-muted" data-fade>Also built</span>
+        <div class="also_grid" data-stagger>
+          <div class="also_card glass">
+            <p class="also_title">Predict — Blood Report Generator</p>
+            <p class="also_desc">AI-driven analytics dashboard for real-time medical data visualisation, with secure data handling.</p>
+            <p class="text-mono also_stack">React.js · D3.js · Python FastAPI</p>
+          </div>
+          <div class="also_card glass">
+            <p class="also_title">Document Management System</p>
+            <p class="also_desc">Full stack document storage and retrieval with 30% faster file indexing and access times.</p>
+            <p class="text-mono also_stack">React.js · Node.js · AWS S3</p>
+          </div>
+          <div class="also_card glass">
+            <p class="also_title">Family Search Tree</p>
+            <p class="also_desc">Interactive family tree with dynamic relationship mapping and efficient asynchronous data handling.</p>
+            <p class="text-mono also_stack">React.js · Zion UI · TanStack Query</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section_experience container">
+      <div class="exp_grid">
+        <div class="exp_intro">
+          <span class="text-mono text-muted">(03) — Experience</span>
+          <h2 class="heading-xl">
+            <span class="mask"><span class="mask_inner" data-rise>Where</span></span>
+            <span class="mask"><span class="mask_inner" data-rise>I’ve</span></span>
+            <span class="mask"><span class="mask_inner is-outline" data-rise>shipped</span></span>
+          </h2>
+          <p class="section_intro" data-fade>Nearly four years across two Bengaluru software companies — enterprise SaaS and CRM today; document management and financial-services dashboards before that.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline_track"><div class="timeline_fill" data-draw></div></div>
+
+          <article class="job_card glass" data-fade>
+            <span class="job_dot is-current" aria-hidden="true"></span>
+            <div class="job_meta"><span class="text-mono">Mar 2025 — Present</span><span class="text-mono text-muted">Bengaluru, India</span></div>
+            <div>
+              <h3 class="job_title">Software Developer</h3>
+              <p class="job_company">Skad IT Solutions L.L.C</p>
+            </div>
+            <ul class="job_list">
+              <li>Build enterprise SaaS and CRM platforms end to end with React.js, Next.js and TypeScript, from the interface to the REST API layer.</li>
+              <li>Develop and integrate Node.js REST endpoints for CRM features such as lead tracking and analytics.</li>
+              <li>Created a reusable UI component library with shadcn/ui and Tailwind CSS, improving team development efficiency by 40%.</li>
+              <li>Reached 90%+ test coverage with Jest and React Testing Library, enforced through GitHub Actions CI/CD.</li>
+              <li>Led refactoring of large codebases to cut technical debt and improve performance and maintainability.</li>
+            </ul>
+          </article>
+
+          <article class="job_card glass" data-fade>
+            <span class="job_dot" aria-hidden="true"></span>
+            <div class="job_meta"><span class="text-mono">Jan 2023 — Feb 2025</span><span class="text-mono text-muted">Bengaluru, India</span></div>
+            <div>
+              <h3 class="job_title">Software Developer</h3>
+              <p class="job_company">Extrieve Technologies</p>
+            </div>
+            <ul class="job_list">
+              <li>Built a Document Management System with a React.js and TypeScript front end and Node.js services on AWS S3 — 30% faster file indexing and access.</li>
+              <li>Built dashboards for financial-services clients with React Query, Redux Toolkit and Tailwind CSS, improving data refresh rates by 35%.</li>
+              <li>Automated build and deployment with Webpack and GitHub Actions, cutting deployment time by 50%.</li>
+              <li>Wrote unit and functional tests with Jest and Mocha across UI and service code.</li>
+              <li>Worked in an Agile team: sprint planning, peer code reviews and retrospectives.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section_stack container">
+      <div class="section_head">
+        <div class="section_head-title">
+          <span class="text-mono text-muted">(04) — Toolkit</span>
+          <h2 class="heading-xl">
+            <span class="mask"><span class="mask_inner" data-rise>Stack &amp;</span></span>
+            <span class="mask"><span class="mask_inner is-outline" data-rise>craft</span></span>
+          </h2>
+        </div>
+        <p class="section_intro" data-fade>The tools I reach for to take a feature from UI and API design through testing and CI/CD deployment.</p>
+      </div>
+      <div class="stack_grid" data-stagger>
+        <div class="stack_card glass">
+          <div class="stack_card-head"><span class="text-mono">Languages</span><span class="text-mono text-dim">01</span></div>
+          <div class="chip_row"><span class="chip">JavaScript (ES6+)</span><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">HTML5</span><span class="chip">CSS3</span></div>
+        </div>
+        <div class="stack_card glass">
+          <div class="stack_card-head"><span class="text-mono">Frontend</span><span class="text-mono text-dim">02</span></div>
+          <div class="chip_row"><span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">Redux Toolkit</span><span class="chip">TanStack Query</span><span class="chip">Tailwind CSS</span><span class="chip">shadcn/ui</span><span class="chip">D3.js</span></div>
+        </div>
+        <div class="stack_card glass">
+          <div class="stack_card-head"><span class="text-mono">Backend</span><span class="text-mono text-dim">03</span></div>
+          <div class="chip_row"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Flask</span><span class="chip">FastAPI</span><span class="chip">REST API design</span></div>
+        </div>
+        <div class="stack_card glass">
+          <div class="stack_card-head"><span class="text-mono">Data &amp; cloud</span><span class="text-mono text-dim">04</span></div>
+          <div class="chip_row"><span class="chip">MongoDB</span><span class="chip">PostgreSQL</span><span class="chip">AWS S3</span></div>
+        </div>
+        <div class="stack_card glass">
+          <div class="stack_card-head"><span class="text-mono">Testing</span><span class="text-mono text-dim">05</span></div>
+          <div class="chip_row"><span class="chip">Jest</span><span class="chip">React Testing Library</span><span class="chip">Mocha</span><span class="chip">Unit</span><span class="chip">Integration</span></div>
+        </div>
+        <div class="stack_card glass">
+          <div class="stack_card-head"><span class="text-mono">Tools &amp; practice</span><span class="text-mono text-dim">06</span></div>
+          <div class="chip_row"><span class="chip">Git</span><span class="chip">GitHub Actions</span><span class="chip">CI/CD</span><span class="chip">Webpack</span><span class="chip">Agile / Scrum</span><span class="chip">Code reviews</span><span class="chip">Performance</span></div>
+        </div>
+      </div>
+      <div class="stack_grid is-info" data-stagger>
+        <div class="info_card">
+          <span class="text-mono">Education</span>
+          <p class="info_title">Bachelor of Computer Applications (BCA), Computer Science</p>
+          <p class="info_text">University of Mysore · 2019 — 2022</p>
+        </div>
+        <div class="info_card">
+          <span class="text-mono">Certifications</span>
+          <p class="info_title">Advanced React &amp; TypeScript</p>
+          <p class="info_text">Udemy · 2024 — plus Agile Software Development, Udemy</p>
+        </div>
+        <div class="info_card">
+          <span class="text-mono">Languages spoken</span>
+          <p class="info_title">English · Kannada · Hindi · Urdu</p>
+          <p class="info_text">Comfortable with distributed and local teams</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section_contact">
+      <h2 class="contact_title">
+        <span class="contact_line" data-big>Let’s build</span>
+        <span class="contact_line is-outline" data-big>something real</span>
+      </h2>
+      <div class="container">
+        <div class="contact_panel glass" data-fade>
+          <div class="contact_main">
+            <span class="text-mono text-muted">(05) — Contact</span>
+            <p class="contact_text">Have a product to build or a role to fill? Send a note and I’ll get back to you.</p>
+            <a class="contact_email" href="mailto:shaheer00011011@gmail.com">shaheer00011011@gmail.com</a>
+          </div>
+          <div class="contact_links">
+            <a class="contact_link" href="https://github.com/shaheer-git" target="_blank" rel="noopener"><span>GitHub</span><span class="text-mono contact_link-value">shaheer-git ↗</span></a>
+            <a class="contact_link" href="tel:+919019095749"><span>Phone</span><span class="text-mono contact_link-value">+91 90190 95749</span></a>
+            <div class="contact_link is-static"><span>Based in</span><span class="text-mono contact_link-value">Bengaluru, Karnataka</span></div>
+          </div>
+        </div>
+      </div>
+      <footer class="footer container">
+        <span class="text-mono text-muted">© 2026 Mohammed Shaheer</span>
+        <span class="text-mono text-muted">Built with GSAP · Three.js</span>
+        <a href="#top" class="footer_top text-mono">Back to top ↑</a>
+      </footer>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>

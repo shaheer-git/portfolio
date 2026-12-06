@@ -1,0 +1,19 @@
+{
+  "name": "mohammed-shaheer-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Black-and-white portfolio — static HTML/CSS/JS with GSAP and Three.js, built with esbuild.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs --serve --dev",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs --serve"
+  },
+  "dependencies": {
+    "gsap": "3.12.5",
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0"
+  }
+}
