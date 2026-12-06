@@ -4,8 +4,20 @@
     {
       "name": "portfolio",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["scripts/build.mjs", "--serve"],
+      "runtimeArgs": [
+        "scripts/build.mjs",
+        "--serve"
+      ],
       "port": 5173
+    },
+    {
+      "name": "profile-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "-e",
+        "import('./scripts/serve.mjs').then(m=>m.serve('.',5174))"
+      ],
+      "port": 5174
     }
   ]
 }
